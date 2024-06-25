@@ -1,4 +1,5 @@
 ![image](https://github.com/PaulaAndriela/Projetos_Power_BI/assets/161093814/0b798124-8bb2-4f82-ad69-d4f0764c792a)
+![image](https://github.com/PaulaAndriela/PaulaAndriela/assets/161093814/037c2b69-94d5-4a51-ba0c-67b354f25097)
 
 PTBR
 Como criadora do dashboard "Estoque e Vendas", gostaria de compartilhar um pouco sobre o processo de desenvolvimento e os objetivos que eu tinha em mente ao criar esta ferramenta.
