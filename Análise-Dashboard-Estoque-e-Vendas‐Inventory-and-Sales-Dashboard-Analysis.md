@@ -90,3 +90,4 @@ I believe this dashboard will be a valuable tool for managers and sales teams, p
 For those interested in seeing the dashboard in action, it is available on my GitHub repository [here](https://github.com/PaulaAndriela/Projetos_Power_BI).
 
 If you have any questions or suggestions, feel free to reach out. I'm always open to new ideas and feedback that can further enhance this project.
+[DASHBOARD ESTOQUE E VENDAS.pdf](https://github.com/user-attachments/files/15976446/DASHBOARD.ESTOQUE.E.VENDAS.pdf)
