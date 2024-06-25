@@ -2,7 +2,7 @@
 ![PEOPLE2](https://github.com/PaulaAndriela/PaulaAndriela/assets/161093814/1b0f3810-e114-4c88-b293-9bdd0e287cc1)
 PT
 
-##### Projeto: Dashboard de Recursos Humanos 
+#### Projeto: Dashboard de Recursos Humanos 
 
 Como analista de dados, desenvolvi o dashboard de Recursos Humanos, com o objetivo de fornecer uma ferramenta robusta para a análise de dados de RH. Esse projeto foi pensado para ajudar os gestores a obter insights valiosos sobre a força de trabalho, facilitando a tomada de decisões estratégicas.
 
