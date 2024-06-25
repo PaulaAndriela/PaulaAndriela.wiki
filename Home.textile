@@ -1,6 +1,6 @@
 👋 Bem Vindo! Welcome !
 
-Sou Paula Andriela, abaixo você pode visualizar um breve resumo dos meus projetos em Análises de Dados e Business Intellingence.
+Sou Paula Andriela,  abaixo você pode visualizar um breve resumo dos meus projetos em Análises de Dados e Business Intellingence.
 
 EN
 
@@ -10,6 +10,7 @@ I'm Paula Andriela, below you can see a brief summary of my projects in Data Ana
 
 PTBR
 
+👩🏻‍💻 Analista de Business Intelligence especializado em proporcionar uma visão abrangente ao negócio com uma linguagem simples por meio de BI, Data Science, Dashboard, relatórios, Excel e KPIs.
 
 Abaixo um overview dos Projetos que já realizei para as mais diversas áreas.
 
@@ -20,6 +21,9 @@ Abaixo um overview dos Projetos que já realizei para as mais diversas áreas.
 * Estoque e Vendas.
 
 EN
+Passionate about Analytics and Business
+
+👩🏻‍💻 Business Intelligence Analyst specialized in providing comprehensive business insights through BI, Data Science, Dashboard, Reports,Excel and KPIs using simple language.
 
 Below is an overview of the Projects I have already carried out in the most diverse areas.
 
